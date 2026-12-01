@@ -84,6 +84,12 @@ form.join input{flex:1;font:inherit;padding:14px 16px;border-radius:10px;border:
 .social-dot{flex:none;width:10px;height:10px;border-radius:50%;background:#22c55e;animation:snPulso 2s ease-out infinite}
 @keyframes snPulso{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
 .social + form.join{margin-top:14px}
+/* modo venta: botón Comprar (va a /comprar/, que cuenta en Umami y abre Gumroad) */
+.buy{margin-top:32px}
+.buy .btn{font-size:18px;padding:16px 34px}
+.perks{list-style:none;margin:24px auto 0;padding:0;display:inline-flex;flex-direction:column;gap:10px;text-align:left;font-size:16px;color:#d6d6d6}
+.perks li{position:relative;padding-left:26px}
+.perks li::before{content:"";position:absolute;left:4px;top:.45em;width:8px;height:8px;border-radius:50%;background:#22c55e}
 /* fotos de piezas impresas, antes de la animación */
 .prints{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:32px 0 30px}
 .prints figure{margin:0}
@@ -171,6 +177,7 @@ ul.who li{margin:6px 0}
 .cta{text-align:center}
 .cta h2{margin:0 auto;max-width:20ch}
 .cta form.join{margin:32px auto 0}
+.cta .buy{text-align:center}
 .cta .under{max-width:52ch;margin:12px auto 0}
 .legal{font-size:13px;color:var(--mut);margin-top:22px}
 .legal a{color:inherit;text-decoration:underline}
@@ -226,6 +233,7 @@ body{overflow-x:clip}
   .prints figure{scroll-snap-align:start}
   .prints figcaption{font-size:14px}
   .hero-txt .under{order:5}
+  .hero-txt .buy{order:4;margin-top:24px}
   .hero-txt .vmode-txt{order:6;margin-top:28px;font-size:15px;color:var(--mut)}
   .hero-txt .lead{order:7}
   .launch .tag{margin-bottom:6px}
@@ -240,6 +248,8 @@ body{overflow-x:clip}
   form.join{flex-direction:column;margin-top:20px;max-width:none}
   form.join input{font-size:16px;padding:15px 16px;min-height:52px}
   form.join .btn{width:100%;min-height:52px;font-size:17px}
+  .buy .btn{display:block;width:100%;text-align:center;min-height:54px;font-size:17px}
+  .perks{margin-top:16px;font-size:15px}
   .under{font-size:13px;text-align:center}
 
   /* impresoras: una sola fila que se desliza */
@@ -273,6 +283,7 @@ body{overflow-x:clip}
   .about p{font-size:17px}
   .cta h2{font-size:clamp(28px,8.5vw,36px)}
   .cta form.join{margin-top:22px}
+  .cta .buy{margin-top:22px}
   .legal{font-size:12px}
   footer{padding:28px 0 calc(96px + env(safe-area-inset-bottom))}
 
@@ -421,7 +432,7 @@ section.cta.vdark .join-msg{color:#eceef3}
   <div class="wrap">
     <div class="logo">sn_<b>non-planar</b></div>
     <nav class="lang" aria-label="Idioma / Language"><a href="../" hreflang="es" lang="es" data-umami-event="cambiar-idioma" data-umami-event-a="es" onclick="try{localStorage.setItem(&quot;sn-lang&quot;,&quot;es&quot;)}catch(e){}">ES</a><a href="./" hreflang="en" lang="en" aria-current="true" data-umami-event="cambiar-idioma" data-umami-event-a="en" onclick="try{localStorage.setItem(&quot;sn-lang&quot;,&quot;en&quot;)}catch(e){}">EN</a><a href="../pt/" hreflang="pt" lang="pt" data-umami-event="cambiar-idioma" data-umami-event-a="pt" onclick="try{localStorage.setItem(&quot;sn-lang&quot;,&quot;pt&quot;)}catch(e){}">PT</a></nav>
-    <a class="btn" href="#anotate" data-umami-event="boton-lo-quiero" data-umami-event-lugar="encabezado">I want it!</a>
+    <a class="btn" href="https://sebanumata.github.io/sn-nonplanar/comprar/?utm_source=landing&amp;utm_medium=encabezado" data-umami-event="boton-comprar" data-umami-event-lugar="encabezado">Buy</a>
   </div>
 </header>
 
@@ -432,25 +443,17 @@ section.cta.vdark .join-msg{color:#eceef3}
       <h1 class="hero-h1"><span>Blender add-on</span> <span class="nw">for 3D printing</span></h1>
       <p class="vmode"><span class="vmode-chip">Vase Mode</span> <span class="vmode-txt">For now it's for vase mode only: one continuous spiral wall, from the base to the rim. Infill mode comes in a future version.</span></p>
       <p class="lead">sn_non-planar generates your part's G-code without leaving Blender, ready to print. Smoother surfaces, stronger parts and shapes a regular slicer just can't make.</p>
-      <p class="social"><span class="social-dot" aria-hidden="true"></span><span><b>+430 people</b> already signed up. Join them!</span></p>
-      <form class="join" data-sn-form="" data-origen="landing-arriba">
-        <input type="email" name="email" required="" placeholder="Your email">
-        <input type="text" name="sitio_web" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn" type="submit">I want it!</button>
-      </form>
-      <p class="under">Be among the first to try it.</p>
+      <div class="buy"><a class="btn" href="https://sebanumata.github.io/sn-nonplanar/comprar/?utm_source=landing&amp;utm_medium=hero" data-umami-event="boton-comprar" data-umami-event-lugar="hero">Buy now</a></div>
+      <p class="under">Instant download from Gumroad. Free updates forever.</p>
     </div>
     <div class="launch">
-      <span class="tag">Launch</span>
-      <p class="fl-title">12/12 – 12:12</p>
-      <div class="fl" id="sn-count" data-launch="2026-12-12T12:12:00-03:00">
-        <div><span class="fl-tile"><b id="cd-d">--</b></span><small>days</small></div>
-        <div><span class="fl-tile"><b id="cd-h">--</b></span><small>hours</small></div>
-        <div><span class="fl-tile"><b id="cd-m">--</b></span><small>min</small></div>
-        <div><span class="fl-tile"><b id="cd-s">--</b></span><small>sec</small></div>
-      </div>
-      <p class="fl-sub">Saturday, December 12, 12:12 p.m. (Argentina time, UTC−3)</p>
-      <p class="launch-done" id="cd-done" hidden="">It's out!</p>
+      <span class="tag">Available now</span>
+      <p class="fl-title">It's out!</p>
+      <ul class="perks">
+        <li>Instant download from Gumroad</li>
+        <li>Free updates forever</li>
+        <li>You can sell what you print</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -741,21 +744,16 @@ section.cta.vdark .join-msg{color:#eceef3}
 <section class="cta vdark" id="anotate">
   <canvas id="intro" aria-hidden="true"></canvas>
   <div class="wrap">
-    <h2>Join<br>the list!</h2>
-    <form class="join" data-sn-form="" data-origen="landing-abajo">
-      <input type="email" name="email" required="" placeholder="Your email">
-      <input type="text" name="sitio_web" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn" type="submit">I want it!</button>
-    </form>
-    <p class="under">No spam. I'm Seba (not an AI), and I'll send you emails written by me with project news and a step-by-step on how to get going.</p>
-    <p class="legal">By signing up, you agree to receive emails about sn_non-planar and to have your email stored with Google (USA). You can unsubscribe at any time. <a href="privacidad.html">Privacy policy</a></p>
+    <h2>Start printing<br>non-planar</h2>
+    <div class="buy"><a class="btn" href="https://sebanumata.github.io/sn-nonplanar/comprar/?utm_source=landing&amp;utm_medium=final" data-umami-event="boton-comprar" data-umami-event-lugar="final">Buy now</a></div>
+    <p class="under">Pay once on Gumroad and download it right away. Updates are free forever.</p>
   </div>
 </section>
 
 <!-- barra fija abajo, solo en celular -->
 <div class="mbar" id="sn-mbar">
-  <p class="mbar-txt">Join the list · out on 12.12</p>
-  <a class="btn" href="#anotate" data-umami-event="boton-lo-quiero" data-umami-event-lugar="barra-celular">I want it!</a>
+  <p class="mbar-txt">Available now on Gumroad</p>
+  <a class="btn" href="https://sebanumata.github.io/sn-nonplanar/comprar/?utm_source=landing&amp;utm_medium=barra-celular" data-umami-event="boton-comprar" data-umami-event-lugar="barra-celular">Buy</a>
 </div>
 
 <footer>
@@ -1612,7 +1610,7 @@ section.cta.vdark .join-msg{color:#eceef3}
 // Barra fija de celular: aparece al pasar el formulario de arriba y se esconde en el formulario final
 (function(){
   const bar = document.getElementById('sn-mbar');
-  const top = document.querySelector('.hero form.join');
+  const top = document.querySelector('.hero form.join, .hero .buy');
   const end = document.getElementById('anotate');
   if(!bar || !top || !end || !('IntersectionObserver' in window)) return;
   let pastTop = false, atEnd = false;

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>sn_non-planar · Gumroad</title>
+<noscript><meta http-equiv="refresh" content="0;url=https://sebanumata.gumroad.com/l/sn-nonplanar"></noscript>
+<style>html,body{margin:0;height:100%;background:#000;color:#bbb;font:15px system-ui,sans-serif}
+body{display:flex;align-items:center;justify-content:center}a{color:#fff}</style>
+<script>
+var snDest="https://sebanumata.gumroad.com/l/sn-nonplanar"+location.search, snIdo=false;
+function snGo(){if(snIdo)return;snIdo=true;location.replace(snDest);}
+function snTrack(){try{
+  var q=new URLSearchParams(location.search);
+  var d={origen:q.get("utm_source")||"directo",medio:q.get("utm_medium")||"",campana:q.get("utm_campaign")||""};
+  Promise.all([umami.track(),umami.track("ir-a-gumroad",d)]).then(snGo,snGo);
+}catch(e){snGo();}}
+setTimeout(snGo,1500);
+</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="47abc882-46cf-43f9-bfaf-ce4189b0ebf0" data-domains="sebanumata.github.io" data-auto-track="false" onload="snTrack()"></script>
+</head><body><p>Abriendo Gumroad… <a href="https://sebanumata.gumroad.com/l/sn-nonplanar">Abrir</a></p></body></html>

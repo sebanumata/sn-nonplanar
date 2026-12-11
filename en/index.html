@@ -52,6 +52,8 @@ header .wrap{display:flex;justify-content:space-between;align-items:center}
 .logo{font-family:var(--serif);font-size:22px;font-weight:600}
 .logo b{color:var(--acc);font-weight:600}
 header a.btn{padding:9px 16px;font-size:14px}
+header a.modos{color:var(--mut);text-decoration:none;font-size:14px;margin-right:16px;white-space:nowrap}header a.modos:hover{color:var(--ink)}
+footer a.modos-pie{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 
 /* hero */
 .hero{border-top:0;padding:48px 0 72px}
@@ -212,6 +214,7 @@ body{overflow-x:clip}
     -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   .logo{font-size:19px}
   header a.btn{padding:8px 14px;font-size:14px}
+  header a.modos{display:none}
 
   /* hero: título + Vase Mode → lanzamiento → formulario → textos explicativos */
   .hero{padding:26px 0 44px}
@@ -432,6 +435,7 @@ section.cta.vdark .join-msg{color:#eceef3}
   <div class="wrap">
     <div class="logo">sn_<b>non-planar</b></div>
     <nav class="lang" aria-label="Idioma / Language"><a href="../" hreflang="es" lang="es" data-umami-event="cambiar-idioma" data-umami-event-a="es" onclick="try{localStorage.setItem(&quot;sn-lang&quot;,&quot;es&quot;)}catch(e){}">ES</a><a href="./" hreflang="en" lang="en" aria-current="true" data-umami-event="cambiar-idioma" data-umami-event-a="en" onclick="try{localStorage.setItem(&quot;sn-lang&quot;,&quot;en&quot;)}catch(e){}">EN</a><a href="../pt/" hreflang="pt" lang="pt" data-umami-event="cambiar-idioma" data-umami-event-a="pt" onclick="try{localStorage.setItem(&quot;sn-lang&quot;,&quot;pt&quot;)}catch(e){}">PT</a></nav>
+    <a class="modos" href="https://sebanumata.github.io/sn-nonplanar/modos/" data-umami-event="ir-a-modos" data-umami-event-lugar="encabezado">The five modes</a>
     <a class="btn" href="https://sebanumata.github.io/sn-nonplanar/comprar/?utm_source=landing&amp;utm_medium=encabezado" data-umami-event="boton-comprar" data-umami-event-lugar="encabezado">Buy</a>
   </div>
 </header>
@@ -759,6 +763,7 @@ section.cta.vdark .join-msg{color:#eceef3}
 <footer>
   <div class="wrap">
     <p>sn_non-planar™ · © 2026 sebanumata. All rights reserved</p>
+    <p><a class="modos-pie" href="https://sebanumata.github.io/sn-nonplanar/modos/" data-umami-event="ir-a-modos" data-umami-event-lugar="pie">The five modes, from the inside</a></p>
     <p>Made by @sebanumata</p>
   </div>
 </footer>

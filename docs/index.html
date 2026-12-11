@@ -28,7 +28,7 @@ header .brand span{color:var(--mut);font-weight:400}
 header .sp{flex:1}
 header a.btn{font:600 14px var(--sans);text-decoration:none;color:var(--acc-ink);background:var(--acc);
 padding:8px 14px;border-radius:999px;white-space:nowrap}
-header a.lnk{font-size:14px;color:var(--mut);text-decoration:none}
+header a.lnk{font-size:14px;color:var(--mut);text-decoration:none}.modos .sm{display:none}
 .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;max-width:1180px;margin:0 auto;padding:32px 24px 80px}
 nav{position:sticky;top:80px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font-size:14px}
 nav p{margin:0 0 8px;color:var(--mut);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
@@ -60,7 +60,7 @@ td:last-child{color:var(--mut);width:16%}
 footer{max-width:1180px;margin:0 auto;padding:24px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
 @media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr);gap:16px;padding:20px 16px 60px}
 nav{position:static;max-height:none;background:var(--card);border-radius:12px;padding:12px}
-.hero{padding:24px 16px 0}.hero h1{font-size:34px;overflow-wrap:anywhere}header .brand span{display:none}h1{font-size:26px}header a.lnk{display:none}
+.hero{padding:24px 16px 0}.hero h1{font-size:34px;overflow-wrap:anywhere}header .brand span{display:none}h1{font-size:26px}header a.lnk{display:none}header a.lnk.modos{display:inline;white-space:nowrap}header .brand{white-space:nowrap}.modos .lg{display:none}.modos .sm{display:inline}
 figure .imgs.two{flex-direction:column;align-items:center}figure .imgs.two img{max-width:100%}}
 </style>
 </head>
@@ -68,6 +68,7 @@ figure .imgs.two{flex-direction:column;align-items:center}figure .imgs.two img{m
 <header>
 <a class="brand" href="./">sn_non-planar <span>Documentation</span></a>
 <span class="sp"></span>
+<a class="lnk modos" href="../modos/"><span class="lg">The five modes</span><span class="sm">Modes</span></a>
 <a class="lnk" href="../">Website</a>
 <a class="btn" href="sn-non-planar-step-by-step-guide.pdf" download>Download PDF</a>
 </header>
